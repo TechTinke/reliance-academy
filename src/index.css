@@ -15,21 +15,21 @@ body {
   font-family: var(--body-font);
   color: var(--text);
   background-color: var(--background);
+  font-size: 16px; /* Base for rem */
 }
 
 h1,
 h2 {
   font-family: var(--title-font);
-  font-size: 2.5rem; /* Slightly smaller for balance */
+  font-weight: 700;
   color: var(--primary);
-  font-weight: 700; /* Bolder but clean */
 }
 
 h3,
 h4 {
   font-family: var(--heading-font);
   font-weight: 600;
-  font-style: normal; /* Remove italic for sleeker look */
+  font-style: normal;
 }
 
 p.bold-italic {
@@ -44,29 +44,29 @@ p.bold-italic {
 }
 
 .btn-primary:hover {
-  background-color: #3b4a8a; /* Darker hover for depth */
+  background-color: #3b4a8a;
 }
 
 .card {
-  background-color: rgba(255, 255, 255, 0.15); /* Slightly less transparent */
+  background-color: rgba(255, 255, 255, 0.15);
   border: 1px solid var(--accent);
   transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .card:hover {
-  transform: scale(1.03); /* Subtle scale */
-  box-shadow: 0 0 8px rgba(107, 114, 142, 0.5); /* Match muted blue */
+  transform: scale(1.03);
+  box-shadow: 0 0 8px rgba(107, 114, 142, 0.5);
 }
 
 a {
   text-decoration: none;
 }
 
-/* Ensure carousel captions are sleek */
+/* Carousel captions */
 .carousel-caption {
   background: none;
   padding: 0;
-  border: none; /* Remove borders */
+  border: none;
 }
 
 header,
@@ -74,14 +74,13 @@ footer {
   display: block !important;
 }
 
-/* Reduce header and navbar width */
+/* Header and navbar */
 header .container,
 nav .container-fluid {
-  max-width: 80%; /* Reduced width */
+  max-width: 80%;
   margin: 0 auto;
 }
 
-/* Footer links without underline */
 footer a {
   text-decoration: none !important;
   color: #f3f4f6;
@@ -93,19 +92,18 @@ footer a:hover {
 
 /* Hero carousel */
 .carousel-inner .carousel-item {
-  transition: transform 0.5s ease; /* Smooth left-to-right */
+  transition: transform 0.5s ease;
 }
 
 .carousel-inner .carousel-item img {
   width: 100%;
-  height: 600px;
   object-fit: cover;
   border-radius: 8px;
 }
 
-/* Sneak peek carousel: single centered image */
+/* Sneak peek carousel */
 .sneak-peek-carousel .carousel-inner {
-  overflow: hidden; /* Prevent overlap */
+  overflow: hidden;
 }
 
 .sneak-peek-carousel .carousel-item {
@@ -113,18 +111,16 @@ footer a:hover {
   justify-content: center;
   align-items: center;
   opacity: 0;
-  transition: opacity 0.5s ease, transform 0.5s ease; /* Smooth transition */
-  transform: translateX(100%); /* Start off-screen */
+  transition: opacity 0.5s ease, transform 0.5s ease;
+  transform: translateX(100%);
 }
 
 .sneak-peek-carousel .carousel-item.active {
   opacity: 1;
-  transform: translateX(0); /* Slide into view */
+  transform: translateX(0);
 }
 
 .sneak-peek-carousel .carousel-item > div {
-  width: 300px; /* Square image */
-  height: 300px;
   margin: 0 auto;
 }
 
@@ -135,9 +131,98 @@ footer a:hover {
   border-radius: 8px;
 }
 
-/* Comments carousel: centered text */
+/* Comments carousel */
 .carousel-inner .carousel-item .text-center {
-  width: 80%;
   margin: 0 auto;
   padding: 20px;
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+  body {
+    font-size: 14px;
+  }
+
+  h1,
+  h2 {
+    font-size: 1.8rem;
+  }
+
+  h3,
+  h4 {
+    font-size: 1.2rem;
+  }
+
+  .container {
+    padding: 0 15px;
+  }
+
+  /* Hero carousel */
+  .carousel-inner .carousel-item img {
+    height: 300px; /* Smaller on mobile */
+  }
+
+  .carousel-caption h1 {
+    font-size: 1.5rem;
+    line-height: 1.2;
+  }
+
+  /* Sneak peek carousel */
+  .sneak-peek-carousel .carousel-item > div {
+    width: 200px;
+    height: 200px;
+  }
+
+  .sneak-peek-carousel .carousel-item img {
+    width: 100%;
+    height: 100%;
+  }
+
+  /* Comments carousel */
+  .carousel-inner .carousel-item .text-center {
+    width: 90%;
+    padding: 10px;
+  }
+
+  .carousel-inner .carousel-item .text-center p {
+    font-size: 0.9rem;
+  }
+
+  /* About page images */
+  .col-md-6 img {
+    max-height: 200px;
+  }
+
+  /* Reduce margins */
+  .my-5 {
+    margin-top: 2rem !important;
+    margin-bottom: 2rem !important;
+  }
+
+  /* Navbar */
+  nav .container-fluid {
+    max-width: 100%;
+    padding: 0 10px;
+  }
+}
+
+@media (max-width: 576px) {
+  h1,
+  h2 {
+    font-size: 1.5rem;
+  }
+
+  .carousel-caption h1 {
+    font-size: 1.2rem;
+  }
+
+  .sneak-peek-carousel .carousel-item > div {
+    width: 150px;
+    height: 150px;
+  }
+
+  .carousel-control-prev,
+  .carousel-control-next {
+    width: 10%;
+  }
 }
