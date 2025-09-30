@@ -1,57 +1,37 @@
 import { NavLink } from "react-router-dom";
+import { Navbar, Nav, Container } from "react-bootstrap";
 
-function Navbar() {
+function Navigation() {
   return (
-    <nav className="navbar navbar-expand-lg navbar-dark bg-dark sticky-top py-2">
-      {" "}
-      {/* Reduced padding */}
-      <div className="container-fluid">
-        <button
-          className="navbar-toggler"
-          type="button"
-          data-bs-toggle="collapse"
-          data-bs-target="#navbarNav"
-          aria-controls="navbarNav"
-          aria-expanded="false"
-          aria-label="Toggle navigation"
-        >
-          <span className="navbar-toggler-icon"></span>
-        </button>
-        <div
-          className="collapse navbar-collapse justify-content-center"
-          id="navbarNav"
-        >
-          <ul className="navbar-nav">
-            <li className="nav-item mx-3">
-              <NavLink className="nav-link fw-bold" to="/">
-                Home
-              </NavLink>
-            </li>
-            <li className="nav-item mx-3">
-              <NavLink className="nav-link fw-bold" to="/about">
-                About Us
-              </NavLink>
-            </li>
-            <li className="nav-item mx-3">
-              <NavLink className="nav-link fw-bold" to="/clubs-activities">
-                Clubs and Activities
-              </NavLink>
-            </li>
-            <li className="nav-item mx-3">
-              <NavLink className="nav-link fw-bold" to="/gallery">
-                Gallery
-              </NavLink>
-            </li>
-            <li className="nav-item mx-3">
-              <NavLink className="nav-link fw-bold" to="/contact">
-                Contact Us
-              </NavLink>
-            </li>
-          </ul>
-        </div>
-      </div>
-    </nav>
+    <Navbar expand="md" variant="dark" className="py-0">
+      <Container fluid>
+        <Navbar.Toggle aria-controls="navbar-nav" />
+        <Navbar.Collapse id="navbar-nav">
+          <Nav className="mx-auto">
+            <Nav.Link as={NavLink} to="/" exact activeClassName="active">
+              Home
+            </Nav.Link>
+            <Nav.Link as={NavLink} to="/about" activeClassName="active">
+              About
+            </Nav.Link>
+            <Nav.Link
+              as={NavLink}
+              to="/clubs-activities"
+              activeClassName="active"
+            >
+              Clubs & Activities
+            </Nav.Link>
+            <Nav.Link as={NavLink} to="/gallery" activeClassName="active">
+              Gallery
+            </Nav.Link>
+            <Nav.Link as={NavLink} to="/contact" activeClassName="active">
+              Contact
+            </Nav.Link>
+          </Nav>
+        </Navbar.Collapse>
+      </Container>
+    </Navbar>
   );
 }
 
-export default Navbar;
+export default Navigation;
