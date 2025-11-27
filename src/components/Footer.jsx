@@ -12,10 +12,12 @@ function Footer() {
       <div className="container">
         <div className="row">
           <div className="col-md-4">
+            {/* Local logo from public folder */}
             <img
-              src="https://scontent.fnbo13-1.fna.fbcdn.net/v/t39.30808-6/434028858_979095870645865_3672526506012853280_n.jpg?_nc_cat=108&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=nEfcjk9fga4Q7kNvwEd357m&_nc_oc=AdmYaldNmpkw__9ED_F12-kh1O6qeoltDu7wzGY0LSvFpHlCujE3u3D1rObgGVWfM8c&_nc_zt=23&_nc_ht=scontent.fnbo13-1.fna&_nc_gid=K3278YEmJZ8W37JouF-ZGQ&oh=00_AfbZrm4pu32Kd9juAOQ9QgD_24rTAw2wgWhIJYvrEZzxdw&oe=68E18FC0"
-              alt="Logo"
+              src="/gallery/logo.jpeg"
+              alt="Reliance Academy Logo"
               width="200"
+              className="mb-3"
             />
             <h5 className="fw-bold">Reliance Academy</h5>
             <p>Labor Omnia Vincit</p>
@@ -25,31 +27,36 @@ function Footer() {
               vibrant environment.
             </p>
           </div>
+
           <div className="col-md-4">
             <h5 className="fw-bold">Quick Links</h5>
             <ul className="list-unstyled">
               <li>
-                <a href="/about" className="text-white">
+                <a href="/about" className="text-white text-decoration-none">
                   About Us
                 </a>
               </li>
               <li>
-                <a href="/clubs-activities" className="text-white">
+                <a
+                  href="/clubs-activities"
+                  className="text-white text-decoration-none"
+                >
                   Clubs and Activities
                 </a>
               </li>
               <li>
-                <a href="/gallery" className="text-white">
+                <a href="/gallery" className="text-white text-decoration-none">
                   Gallery
                 </a>
               </li>
               <li>
-                <a href="/contact" className="text-white">
+                <a href="/contact" className="text-white text-decoration-none">
                   Contact
                 </a>
               </li>
             </ul>
           </div>
+
           <div className="col-md-4">
             <h5 className="fw-bold">Contact</h5>
             <p>
@@ -63,9 +70,9 @@ function Footer() {
             </p>
           </div>
         </div>
+
         <div className="text-center mt-3">
-          &copy; {new Date().getFullYear()} Reliance Academy. All rights
-          reserved.
+          © {new Date().getFullYear()} Reliance Academy. All rights reserved.
         </div>
       </div>
     </footer>

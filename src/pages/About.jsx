@@ -1,12 +1,14 @@
+import React from "react";
 import Carousel from "react-bootstrap/Carousel";
 
 function About() {
   return (
     <div>
+      {/* Hero Section */}
       <div className="position-relative">
         <img
-          src="https://siwi.org/wp-content/uploads/2021/09/colorful-water-drop-splash-e1635164525186.jpg"
-          alt="About Hero"
+          src="/gallery/hero.jpg"
+          alt="About Reliance Academy"
           className="w-100"
           style={{ height: "300px", objectFit: "cover", borderRadius: "8px" }}
         />
@@ -15,6 +17,7 @@ function About() {
         </div>
       </div>
 
+      {/* Main Content */}
       <div className="container my-5">
         <div className="row">
           <div className="col-md-6">
@@ -29,13 +32,15 @@ function About() {
               Kitengela, Kenya, offering a refreshing foundation rooted in play
               and intentional growth.
             </p>
+
             <img
-              src="https://scontent.fnbo13-1.fna.fbcdn.net/v/t39.30808-6/540994913_1383185923570189_6370522732359788974_n.jpg?_nc_cat=102&ccb=1-7&_nc_sid=f727a1&_nc_eui2=AeHJQIFYEFCLFMzj7M-hmQgb6s5658c0dHvqznrnxzR0e_RkW34cvadqMBl-A8IIv4nSWlQo-aB49SYOfzvUiLpQ&_nc_ohc=TCXUHQYxA9QQ7kNvwGgdHFO&_nc_oc=Adm_U7AhQpvSvT11A0kRwKJDn4VaWCzlmQnco207ZiC02KNXcgIR7UZ2MjguUSIQCXs&_nc_zt=23&_nc_ht=scontent.fnbo13-1.fna&_nc_gid=lQuggNrTlv4Nks6m83e_Hg&oh=00_AfboV5zCc-SevMHq3KwUAHZpMxXZGv9vd9Y73u4V8Ic9qA&oe=68E1A129"
-              alt="Image 1"
-              className="img-fluid my-3 rounded"
-              style={{ maxHeight: "400px", objectFit: "cover" }}
+              src="/gallery/about1.jpg"
+              alt="Children learning and playing"
+              className="img-fluid my-3 rounded shadow-sm"
+              style={{ maxHeight: "400px", width: "100%", objectFit: "cover" }}
             />
-            <p className="bold-italic">
+
+            <p className="fst-italic fw-medium">
               Founded by passionate educators, Reliance Academy was designed for
               children and families who value child-centered learning without
               sacrificing joy and creativity. Our programs are affordably priced
@@ -44,39 +49,43 @@ function About() {
               and fulfilling.
             </p>
           </div>
+
           <div className="col-md-6">
             <img
-              src="https://scontent.fnbo13-1.fna.fbcdn.net/v/t39.30808-6/539430502_1383179643570817_814307053308155235_n.jpg?_nc_cat=101&ccb=1-7&_nc_sid=f727a1&_nc_eui2=AeFQQcz5bdAoYnWfkIW66e8fp5JNkwiD1Y6nkk2TCIPVjr_elqNYJPWZleMlWv3KgLTMe38wEa6WZyls5b5g91so&_nc_ohc=vB7-ISlRecIQ7kNvwHjTxfq&_nc_oc=AdnZQBNcQJD3MbcXmgk8y9O8tlTc3ima-BVxI4xGm_fqhFgS2VzPW0ZMCipx3tJx0MA&_nc_zt=23&_nc_ht=scontent.fnbo13-1.fna&_nc_gid=MOj7_oeGh5fcqp-zwl3h7w&oh=00_AfadZvEY7hyjJ6knwbFWRCccLFxV6SuHFscXd9j1WuzWBQ&oe=68E1A477"
-              alt="Image 2"
-              className="img-fluid my-3 rounded"
-              style={{ maxHeight: "400px", objectFit: "cover" }}
+              src="/gallery/about2.jpg"
+              alt="Happy students at Reliance Academy"
+              className="img-fluid my-3 rounded shadow-sm"
+              style={{ maxHeight: "400px", width: "100%", objectFit: "cover" }}
             />
-            <p className="bold-italic">
+
+            <p className="fst-italic fw-medium">
               Our activities are built around growth and sustainability.
               Everything here is thoughtfully designed to enhance your child's
               experience while caring for their development.
             </p>
-            <ul>
-              <li>
+
+            <ul className="list-unstyled">
+              <li className="mb-2">
                 An interactive music program where young minds explore rhythms
                 and sounds to nourish creativity.
               </li>
-              <li>
+              <li className="mb-2">
                 Swimming sessions for physical wellness and confidence-building
                 in a safe environment.
               </li>
-              <li>
+              <li className="mb-2">
                 Art classes offering hands-on projects for self-expression and
                 fine motor skills.
               </li>
-              <li>
+              <li className="mb-2">
                 Soccer games promoting teamwork, exercise, and fun outdoor play.
               </li>
-              <li>
+              <li className="mb-2">
                 Peaceful story times and group activities ideal for social
                 skills and imagination.
               </li>
             </ul>
+
             <p>
               Whether you're starting your child's education journey or seeking
               a nurturing space, Reliance Academy offers a serene, affordable,
@@ -86,37 +95,48 @@ function About() {
           </div>
         </div>
 
+        {/* Testimonials Carousel */}
         <div className="my-5">
-          <h2 className="text-center fw-bold">
+          <h2 className="text-center fw-bold mb-4">
             What Are Parents and Kids Saying?
           </h2>
-          <Carousel data-bs-ride="carousel" interval={3000}>
+          <Carousel data-bs-ride="carousel" interval={4000}>
             <Carousel.Item>
-              <div className="text-center p-4">
-                <p>
+              <div className="text-center p-5 bg-light rounded">
+                <p className="lead">
                   "Reliance Academy has been a game-changer. Amazing teachers!"
-                  ★★★★★
                 </p>
+                <p className="text-warning">★★★★★</p>
               </div>
             </Carousel.Item>
             <Carousel.Item>
-              <div className="text-center p-4">
-                <p>"Nurturing environment. Our daughter loves it!" ★★★★★</p>
+              <div className="text-center p-5 bg-light rounded">
+                <p className="lead">
+                  "Nurturing environment. Our daughter loves it!"
+                </p>
+                <p className="text-warning">★★★★★</p>
               </div>
             </Carousel.Item>
             <Carousel.Item>
-              <div className="text-center p-4">
-                <p>"Fantastic programs! Highly recommend." ★★★★★</p>
+              <div className="text-center p-5 bg-light rounded">
+                <p className="lead">"Fantastic programs! Highly recommend."</p>
+                <p className="text-warning">★★★★★</p>
               </div>
             </Carousel.Item>
             <Carousel.Item>
-              <div className="text-center p-4">
-                <p>"Affordable and engaging. Son thrives here." ★★★★★</p>
+              <div className="text-center p-5 bg-light rounded">
+                <p className="lead">
+                  "Affordable and engaging. Son thrives here."
+                </p>
+                <p className="text-warning">★★★★★</p>
               </div>
             </Carousel.Item>
             <Carousel.Item>
-              <div className="text-center p-4">
-                <p>"Wonderful community. Keeps us connected." ★★★★★</p>
+              <div className="text-center p-5 bg-light rounded">
+                <p className="lead">
+                  "Wonderful community. Keeps us connected."
+                </p>
+                <p className="text-warning">★★★★★</p>
               </div>
             </Carousel.Item>
           </Carousel>

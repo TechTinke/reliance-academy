@@ -8,7 +8,7 @@ function Navigation() {
         <Navbar.Toggle aria-controls="navbar-nav" />
         <Navbar.Collapse id="navbar-nav">
           <Nav className="mx-auto">
-            <Nav.Link as={NavLink} to="/" exact activeClassName="active">
+            <Nav.Link as={NavLink} to="/" end activeClassName="active">
               Home
             </Nav.Link>
             <Nav.Link as={NavLink} to="/about" activeClassName="active">
